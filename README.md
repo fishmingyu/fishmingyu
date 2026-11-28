@@ -42,7 +42,6 @@ New lessons, phases and examples are the contributions we want most; [CONTRIBUTI
 - 🎓 [Google Scholar](https://scholar.google.com/citations?user=68sFa3IAAAAJ)
 - 💼 [LinkedIn](https://www.linkedin.com/in/fishmingyuee)
 - 𝕏 [X](https://x.com/zhongming_yu)
-- 🏢 [sysevol-ai](https://github.com/sysevol-ai)
 
 ---
 
