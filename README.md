@@ -39,8 +39,8 @@ I work on **LLM agent infrastructure**: building systems where agents are first-
 
 [**CodeNib**](https://github.com/sysevol-ai/CodeNib) builds a Wiki of how a repository works: read it, follow its call paths on a map, and open the file and line behind every claim. Your coding agent gets the same index over MCP, with plugins for Claude Code, Codex and other agents.
 
-<a href="https://demo.codenib.ai/psf__requests?p=redirects">
-  <img alt="The CodeNib Wiki for psf/requests: the page list, a map of the Wiki's areas joined by references from the code index, and the Redirect Resolution page tracing Session.send() to get_redirect_target() with a file and line for each step" src="https://raw.githubusercontent.com/sysevol-ai/CodeNib/main/assets/readme/wiki-map-requests.png" width="720">
+<a href="https://codenib.ai">
+  <img alt="The codenib.ai home page: 'Understand unfamiliar code with evidence', beside a map of the psf/requests Wiki that traces the main path from get() to HTTPAdapter.send() in six steps" src="./assets/codenib-hero.webp" width="720">
 </a>
 
 ### 💬 Join the SysEvol community
