@@ -20,12 +20,12 @@ I work on **LLM agent infrastructure**: building systems where agents are first-
 &nbsp;
 <a href="https://github.com/fishmingyu/agent-infra-cookbook"><img alt="GitHub stars" src="https://img.shields.io/github/stars/fishmingyu/agent-infra-cookbook?style=for-the-badge&logo=github&label=Star" height="28"></a>
 
-[**agent-infra-cookbook**](https://github.com/fishmingyu/agent-infra-cookbook) teaches how agents work by building one: an agent runtime in Python's standard library, one layer at a time. It starts from a single model request and adds streaming, tools, sessions and compaction, sandboxes, MCP, subagents, durable runs, and agents that improve their own code. [The Agent Lab](https://fishmingyu.github.io/agent-infra-cookbook/) teaches the same code as 52 interactive lessons in ten stages, and none of them need an API key.
+[**agent-infra-cookbook**](https://github.com/fishmingyu/agent-infra-cookbook) teaches how agents work by building one: an agent runtime in Python's standard library, one layer at a time. It starts from a single model request and adds streaming, tools, sessions and compaction, sandboxes, MCP, subagents, durable runs, orchestration of harnesses such as Claude Code and Codex, and agents that improve their own code. [The Agent Lab](https://fishmingyu.github.io/agent-infra-cookbook/) teaches the same code as 58 interactive lessons in eleven stages, and none of them need an API key.
 
 <a href="https://fishmingyu.github.io/agent-infra-cookbook/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fishmingyu/agent-infra-cookbook/main/docs/assets/readme/lab-home-dark.webp">
-    <img alt="The Agent Lab home page: the runtime map and the ten stages of the course" src="https://raw.githubusercontent.com/fishmingyu/agent-infra-cookbook/main/docs/assets/readme/lab-home-light.webp" width="720">
+    <img alt="The Agent Lab home page: the runtime map with its parts, and the eleven stages of the course" src="https://raw.githubusercontent.com/fishmingyu/agent-infra-cookbook/main/docs/assets/readme/lab-home-light.webp" width="720">
   </picture>
 </a>
 
@@ -37,10 +37,10 @@ I work on **LLM agent infrastructure**: building systems where agents are first-
 &nbsp;
 <a href="https://huggingface.co/papers/2607.25431"><img alt="Hugging Face: #1 Paper of the Day" src="https://img.shields.io/badge/Hugging%20Face-%231%20Paper%20of%20the%20Day-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="28"></a>
 
-[**CodeNib**](https://github.com/sysevol-ai/CodeNib) builds a Wiki of how a repository works: read it, follow its call paths on a map, and open the file and line behind every claim. Your coding agent gets the same index over MCP, with plugins for Claude Code, Codex and other agents.
+[**CodeNib**](https://github.com/sysevol-ai/CodeNib) builds a Wiki of how a repository works: read it, follow its call paths on a map, and open the file and line behind every claim. Your coding agent gets the same index over MCP, with plugins for Claude Code, Codex and other agents. In preview, it also tells Claude Code or Codex which tests reach the code it just changed.
 
 <a href="https://codenib.ai">
-  <img alt="The codenib.ai home page: 'Understand unfamiliar code with evidence', beside a map of the psf/requests Wiki that traces the main path from get() to HTTPAdapter.send() in six steps" src="./assets/codenib-hero.webp" width="720">
+  <img alt="The codenib.ai home page: 'Understand unfamiliar code with evidence', beside a map of psf/requests drawn as 468 points, one per symbol, in five colored areas, with the path from get() to HTTPAdapter.send() traced in six steps" src="./assets/codenib-hero.webp" width="720">
 </a>
 
 ### 💬 Join the SysEvol community
